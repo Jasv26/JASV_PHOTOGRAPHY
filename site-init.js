@@ -1,5 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
-
 (function(){
   var d = document.documentElement;
   d.classList.add('js');
